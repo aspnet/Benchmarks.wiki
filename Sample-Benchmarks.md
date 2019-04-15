@@ -59,5 +59,5 @@ The `--aspnetcoreversion` and `--runtimeversion` allow to specify which shared f
 ```
 dotnet run -- --server http://asp-perf-lin:5001 --client http://asp-perf-load:5002 `
 -j ../Benchmarks/benchmarks.plaintext.json -n Plaintext `
---aspnetcoreversion `2.2.3` --runtimeversion `2.2.3`
+--aspnetcoreversion 2.2.3 --runtimeversion 2.2.3
 ```
