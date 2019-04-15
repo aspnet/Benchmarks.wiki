@@ -30,3 +30,5 @@ dotnet run -- --server http://asp-perf-win:5001 --client http://asp-perf-load:50
 -j ../Benchmarks/benchmarks.plaintext.json -n Plaintext `
 -i 5 -x `
 ```
+
+> The scenario is run 5 times, then the higher and lower results are excluded in the results.
