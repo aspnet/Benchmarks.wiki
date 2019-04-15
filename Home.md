@@ -1,4 +1,1 @@
-* [Microsoft Internal Benchmarking Infrastructure](https://github.com/aspnet/Benchmarks/wiki/Microsoft-Internal-Benchmarking-Infrastructure)
-* [Sample Benchmarks](https://github.com/aspnet/Benchmarks/wiki/Sample-Benchmarks)
-* [Link to the Benchmarking OneNote](https://microsoft.sharepoint.com/:o:/r/teams/dotnetserver/_layouts/15/WopiFrame.aspx?sourcedoc={65bac997-7690-4a7e-af0c-8180a919af73}&action=edit&wd=target%28Perf%2Eone%7C7EA41CEA-501A-4B4C-ADB4-0392DF989C4A%2FIntroduction%20to%20Benchmarking%20Infrasatructure%7CB8A85179-E19C-44B3-B04E-8A17E1837333%2F%29onenote%3Ahttps%3A%2F%2Fmicrosoft%2Esharepoint%2Ecom%2Fteams%2Fdotnetserver%2FSiteAssets%2FDotNetServer%20Notebook%2FPerf%2Eone#Introduction%20to%20Benchmarking%20Infrasatructure&section-id={7EA41CEA-501A-4B4C-ADB4-0392DF989C4A}&page-id={B8A85179-E19C-44B3-B04E-8A17E1837333}&end)
-* [Link to the Benchmarks UI](http://172.16.228.98:6001/)
+Home page
