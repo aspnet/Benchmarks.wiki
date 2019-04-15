@@ -1,1 +1,2 @@
-Welcome to the Benchmarks wiki!
+* [Microsoft Internal Benchmarking Infrastructure](https://github.com/aspnet/Benchmarks/wiki/Microsoft-Internal-Benchmarking-Infrastructure)
+* [Sample Benchmarks](https://github.com/aspnet/Benchmarks/wiki/Sample-Benchmarks)
