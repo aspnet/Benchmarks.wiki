@@ -20,7 +20,7 @@ dotnet run -- --server http://asp-perf-win:5001 --client http://asp-perf-load:50
 -j ../Benchmarks/benchmarks.plaintext.json -n Plaintext
 ```
 
-## Run Plaintext several times
+## Repeating a scenario
 
 The `-i` argument allows to run the same scenario multiple times. The results are averaged.
 The `-x` argument allows to exclude the extremes results.
